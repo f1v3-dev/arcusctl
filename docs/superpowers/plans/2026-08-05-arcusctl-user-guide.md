@@ -85,7 +85,7 @@ Run:
 ```bash
 test -f docs/getting-started.md
 rg -n "docs/(getting-started|config-file|zk-guide|cluster-guide|troubleshooting)\.md" README.md
-rg -n "ARCUS" README.md docs/getting-started.md
+rg -n '\bARCUS\b' README.md docs/getting-started.md
 git diff --check
 ```
 
@@ -138,7 +138,7 @@ Run:
 
 ```bash
 rg -n "ARCUSCTL_(ZOOKEEPER|HOME)|--config-file|--verbose|~/.arcusctl" docs/config-file.md
-rg -n "ARCUS" docs/config-file.md
+rg -n '\bARCUS\b' docs/config-file.md
 git diff --check
 ```
 
@@ -217,7 +217,7 @@ Run:
 ```bash
 rg -n "zk (deploy|start|status|list|stop|delete)|--node" docs/zk-guide.md
 rg -n "tick_time|init_limit|sync_limit|data_dir|data_log_dir|properties" docs/zk-guide.md
-rg -n "ARCUS" docs/zk-guide.md
+rg -n '\bARCUS\b' docs/zk-guide.md
 git diff --check
 ```
 
@@ -304,7 +304,7 @@ Run:
 ```bash
 rg -n "cluster (deploy|start|status|list|stop|delete)|--node|--group|--purge" docs/cluster-guide.md
 rg -n "servicecode|zookeeper|global_config|options|master|slave|PROCESS_STATUS|ZK_REGISTERED" docs/cluster-guide.md
-rg -n "ARCUS" docs/cluster-guide.md
+rg -n '\bARCUS\b' docs/cluster-guide.md
 git diff --check
 ```
 
@@ -385,7 +385,7 @@ test -f docs/zk-guide.md
 test -f docs/cluster-guide.md
 test -f docs/troubleshooting.md
 rg -n '\]\([^)]*\.md(#[^)]*)?\)' README.md docs/getting-started.md docs/config-file.md docs/zk-guide.md docs/cluster-guide.md docs/troubleshooting.md
-rg -n "ARCUS" README.md docs/getting-started.md docs/config-file.md docs/zk-guide.md docs/cluster-guide.md docs/troubleshooting.md
+rg -n '\bARCUS\b' README.md docs/getting-started.md docs/config-file.md docs/zk-guide.md docs/cluster-guide.md docs/troubleshooting.md
 git diff develop -- docs/command-acl.md
 git diff --check
 ```
